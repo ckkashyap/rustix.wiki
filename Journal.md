@@ -4,5 +4,5 @@ At this point, I have a minimal boot working. All the work is done by GRUB. The 
 
 Plan as it seems to be today. 
 
-1 Figure out how I can use assembly in rust
-1 Start translating code from xv6 64
+1. Figure out how I can use assembly in rust
+1. Start translating code from xv6 64
