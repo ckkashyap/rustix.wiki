@@ -1,3 +1,16 @@
+### Saturday, November 22, 2014
+
+What happened so far ....
+1. Got a handle to using multiple rust files.
+1. Got the UART initialization done - required inline assembly - which seems straight forward.
+
+
+Plan as it seems now
+
+1. Figure out a way to build the kernel on mac and possibly windows. This will make it easy for others to help
+1. The only requirement seems that I need binutils for ld and ofcourse grub-mkrescue. Building grub is turing out to be difficult. So, I need to explore the possibility of booting the kernel using qemu directly - need to convert the kernel to bzImage for that. 
+
+
 ### Sunday, November 16, 2014
 
 At this point, I have a minimal boot working. All the work is done by GRUB. The idea is to translate xv6 to rust.
