@@ -2,20 +2,34 @@
 
 A human readable kernel that can be used for experimentation and potentially some real world scenarios.
 
-# Building
+## Building
 
-## Common Dependencies
+### Common Dependencies
 
 * [Rust](http://www.rust-lang.org/install.html) compiler 
 ````sh
     curl -s https://static.rust-lang.org/rustup.sh | sudo sh
 ````
+
+* [nasm](http://www.nasm.us/)
+
 * Linker - ld
 
+You can download the latest binutils from ftp://ftp.gnu.org/gnu/binutils and then do the usual ./configure; make; make install
+
+I got the information from http://wiki.osdev.org/GCC_Cross-Compiler#Binutils
 
 
-## Building on Mac
+### Building on Mac
 
+Just make sure that you configure binutils with the following options
 
+```sh
+./configure --prefix=$PREFIXDIR --target=x86_64-linux-gnu --disable-nls --disable-werror
+```
 
-## Building on Linux
+After this do a make and make install. Binutils should get installed at _$PREFIX/bin_. Update _staging/Makefile_ to use the newly created ld - which is likely to be called _x86_64-linux-gnu-ld_ 
+
+### Building on Linux
+
+Just install nasm and rust and you should be good to go.
