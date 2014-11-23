@@ -4,6 +4,8 @@ A human readable kernel that can be used for experimentation and potentially som
 
 ## Building
 
+If you have the dependencies installed - its just a matter of hitting _make_ from the root directory.
+
 ### Common Dependencies
 
 * [Rust](http://www.rust-lang.org/install.html) compiler 
