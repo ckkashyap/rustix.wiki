@@ -10,7 +10,6 @@ A human readable kernel that can be used for experimentation and potentially som
 ````sh
     curl -s https://static.rust-lang.org/rustup.sh | sudo sh
 ````
-
 * [nasm](http://www.nasm.us/)
 
 * Linker - ld
