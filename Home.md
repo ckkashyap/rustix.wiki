@@ -33,7 +33,7 @@ Just make sure that you configure binutils with the following options
 
 After this do a make and make install. Binutils should get installed at _$PREFIX/bin_. 
 ```sh
-LINKEDITOR=$PREFIXDIR/bin/x86_64-linux-gnu-ld make
+LINKEDITOR=$PREFIXDIR/bin/x86_64-linux-gnu-ld
 ```
 
 ### Building on Linux
