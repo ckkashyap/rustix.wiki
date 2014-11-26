@@ -21,6 +21,9 @@ curl -s https://static.rust-lang.org/rustup.sh | sudo sh
 * Linker - ld
     You can download the latest binutils from ftp://ftp.gnu.org/gnu/binutils and then do the usual ./configure; make; make install
     I got the information from http://wiki.osdev.org/GCC_Cross-Compiler#Binutils
+
+For mac, you can get pre-built binaries from http://crossgcc.rts-software.org/doku.php?id=compiling_for_linux
+
 * [Qemu](http://wiki.qemu.org/Main_Page) - this is for running the kernel
 
 ### Building on Mac
