@@ -1,3 +1,7 @@
+### Saturday, December 12, 2014
+
+Ran into an issue with Rust - discussing the same here https://github.com/rust-lang/rust/issues/20016
+
 ### Saturday, November 22, 2014
 
 What happened so far ....
