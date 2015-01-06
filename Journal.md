@@ -2,6 +2,8 @@
 
 It is clear that I need to checkout RUST on a daily basis and build since breaking changes get introduced frequently. Hopefully, this will stop after 1.0
 
+Things look good as of now. Need to make steady progress with translating xv6.
+
 ### Saturday, December 12, 2014
 
 Ran into an issue with Rust - discussing the same here https://github.com/rust-lang/rust/issues/20016
