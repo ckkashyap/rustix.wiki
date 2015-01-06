@@ -1,3 +1,7 @@
+### Tuesday, January 6, 2015
+
+It is clear that I need to checkout RUST on a daily basis and build since breaking changes get introduced frequently. Hopefully, this will stop after 1.0
+
 ### Saturday, December 12, 2014
 
 Ran into an issue with Rust - discussing the same here https://github.com/rust-lang/rust/issues/20016
