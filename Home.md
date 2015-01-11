@@ -13,10 +13,7 @@ make run
 
 ### Common Dependencies
 
-* [Rust](http://www.rust-lang.org/install.html) compiler 
-````sh
-curl -s https://static.rust-lang.org/rustup.sh | sudo sh
-````
+* [Rust](http://www.rust-lang.org/install.html) compiler. You'd need to download and build RUST from source. And make sure that Rules.inc is set with the path to the RUST source.
 * [nasm](http://www.nasm.us/)
 * Linker - ld
     You can download the latest binutils from ftp://ftp.gnu.org/gnu/binutils and then do the usual ./configure; make; make install
