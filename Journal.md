@@ -1,3 +1,9 @@
+### Saturday, January 18, 2015
+
+Mac build is broken ... there is some linkage issue that I am not able to figure out. It looks like a bug in the rust compiler. For now I will continue the work on Linux.
+
+After taking the init code from the xv6 project things are more stable.
+
 ### Tuesday, January 6, 2015
 
 It is clear that I need to checkout RUST on a daily basis and build since breaking changes get introduced frequently. Hopefully, this will stop after 1.0
