@@ -36,14 +36,31 @@ For mac, you can get pre-built binaries from http://crossgcc.rts-software.org/do
 make
 make install
 ```
-
-After this do a make and make install. Binutils should get installed at _$PREFIX/bin_. 
+4. Set the following environment variables (assuming that build went through successfully in step 3)
 ```sh
+ARCHIVE=/path/to/binutils/install/bin/x86_64-linux-gnu-ar
 LINKEDITOR=/path/to/binutils/install/bin/x86_64-linux-gnu-ld
 ```
 
-*Important* Please copy libcompiler-rt.a and libmorestack.a from 
+#### RUST
+
+1. Download both Linux and Mac nightly binaries from http://www.rust-lang.org/install.html
+
+2. Uzip the contents under a common directory - say, /path/to/RUST. So, /path/to/RUST will contain the following subdirectories rust-nightly-x86_64-unknown-linux-gnu and rust-nightly-x86_64-apple-darwin
+
+3. Edit Rules.inc and update RUST_ROOT=/path/to/RUST
+
+That's it, just hit make and kernel build should go through.
 
 ### Building on Linux
 
-Common dependencies are sufficient for Linux. Nothing extra needs to be done.
+#### RUST
+
+1. Download  Linux nightly binaries from http://www.rust-lang.org/install.html
+
+2. Uzip the contents under a common directory - say, /path/to/RUST. So, /path/to/RUST will contain the following subdirectory rust-nightly-x86_64-unknown-linux-gnu
+
+3. Edit Rules.inc and update RUST_ROOT=/path/to/RUST
+
+That's it, just hit make and kernel build should go through.
+
